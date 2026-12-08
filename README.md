@@ -56,3 +56,8 @@ If your device becomes unusually hot, slow, unstable, damaged, or otherwise conc
 
 - [Privacy Policy](PRIVACY.md)
 - [Terms of Use](TERMS.md)
+
+## About this repository
+
+Public texts for the Sanivo app (iOS, iPadOS, macOS, visionOS, watchOS): this guide, the privacy policy and the terms.
+The same pages are served at https://syntheastudio.com/sanivo/. App source: [Sanivo](https://github.com/sociofriend/Sanivo).
